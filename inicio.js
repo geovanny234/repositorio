@@ -1,3 +1,4 @@
+//esto hace que funcione el html para poder comprar los libros 
 const controlActivo = sessionStorage.getItem("usuarioActivo");
 const usuarios = JSON.parse(localStorage.getItem("usuarios") || "[]");
 const usuario = usuarios.find(u => u.control === controlActivo);
