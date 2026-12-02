@@ -1,3 +1,4 @@
+//este archi compara lo que el usuario escribio para saber si debe iniciar secion o rechazarlo 
 const formulario = document.getElementById("loginForm");
 
 formulario.addEventListener("submit", function(event) {
