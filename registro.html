@@ -12,6 +12,7 @@
 <body class="bodyinicio">
     <div class="login-card">
         <form id="registroForm">
+         <!-- Aquí empezamos a definir el formulario de registro-->
             <h2>REGISTRO</h2>
             <div class="mb-3">
                 <label for="nombre" class="form-label">nombre</label>
@@ -37,6 +38,7 @@
                 <label for="confirmar" class="form-label">confirmar contrasena</label>
                 <input type="password" class="form-control" id="confirmar" required>
             </div>
+          <!-- en este campo, ponemos el semestre como opción, no como input-->
             <div class="mb-3">
                 <label for="semestre" class="form-label">Semestre</label>
                 <select class="form-control form-control-caret" id="semestre">
@@ -48,6 +50,7 @@
                     <option value="6">6 semestre</option>
                 </select>
             </div>
+         <!-- En este código podemos El campo de especialidad como opción, no como input-->
             <div class="mb-3">
                 <label for="carrera" class="form-label">Carrera</label>
                 <select class="form-control form-control-caret" id="carrera">
@@ -55,6 +58,7 @@
                     <option value="2">ventas</option>
                     <option value="3">alimentos y bebidas</option>
                 </select>
+             <!-- Aquí terminamos el html, presionando el botón de registro y nos debe llevar a la siguiente página-->
             </div>
             <button type="submit" class="btn-solid theme-success bin-login">
                 registrarme
