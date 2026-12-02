@@ -1,3 +1,4 @@
+//*registra los elementos q son  puestos y lo lleva a la página de inicio*//
 const formularioRegistro = document.getElementById("registroForm");
 
 formularioRegistro.addEventListener("submit", function(event) {
