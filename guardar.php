@@ -6,7 +6,7 @@ $usuario = "root";
 $password = ""; // Deja vacío si no configuraste contraseña en tu MySQL
 $base_datos = "integrantes"; // Tu base de datos que mencionaste
 
-// 2. Crear la conexión utilizando la extensión MySQLi
+// verifica si la conexión tiene algún error con mysql, verifica las vsriabrel del servidor, contraseña y bd
 $conexion = new mysqli($host, $usuario, $password, $base_datos);
 
 // Verificar si hay errores en la conexión
@@ -14,7 +14,7 @@ if ($conexion->connect_error) {
     die("Error crítico de conexión: " . $conexion->connect_error);
 }
 
-// 3. Verificar si el formulario envió datos a través del método POST
+// 3. Se verifica que se hayan enviado o recibido los datos usando el método post
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     
     // Capturar el valor del input HTML de manera segura
